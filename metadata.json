@@ -1,0 +1,6 @@
+{
+  "name": "SmartFactory UAE AI",
+  "description": "An Agentic AI assistant and BI dashboard for UAE manufacturing startups and SMEs to optimize planning, reduce defects, and control costs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
